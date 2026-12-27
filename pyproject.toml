@@ -9,7 +9,7 @@ description = "Category theory for composing agent behaviors"
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
-authors = [{name = "Kubo100x"}]
+authors = [{name = "kubo"}]
 keywords = ["agent", "category-theory", "composition", "monads", "functors"]
 classifiers = [
     "Development Status :: 4 - Beta",
